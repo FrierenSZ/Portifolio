@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guilherme Hipólito, fundador da Yolari e desenvolvedor full-stack</title>
+  <meta name="description" content="Portfólio de Guilherme Hipólito: fundador da Yolari, produtos web e agentes de IA, e como contratar um projeto fechado.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+
+  <header class="container">
+    <nav class="nav" aria-label="Principal">
+      <a class="wordmark" href="#main" aria-label="Guilherme Hipólito, início">Guilherme Hipólito</a>
+      <ul class="nav__links">
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li class="nav__mail"><a href="mailto:ghipolitomonteiro@gmail.com">ghipolitomonteiro@gmail.com</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO: um deploy rodando -->
+    <section class="hero container" aria-labelledby="hero-h">
+      <div class="hero__text">
+        <h1 id="hero-h">Quer um sistema no ar?</h1>
+        <p class="lead">Fundador da Yolari. Dev full-stack, do banco de dados ao botão.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="https://wa.me/5511958047400?text=Ol%C3%A1%2C%20Guilherme%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20saber%20mais%20sobre%20seus%20servi%C3%A7os.%20Podemos%20conversar%20sobre%20um%20projeto%3F"><img src="img/stack/whatsapp.svg" width="20" height="20" alt="">Chamar no WhatsApp</a>
+          <a class="btn" href="mailto:ghipolitomonteiro@gmail.com">Mandar um e-mail</a>
+        </div>
+      </div>
+      <figure class="deploy" data-loop>
+        <figcaption><span>deploy.sh</span><button class="btn btn--quiet" type="button" data-loop-toggle aria-pressed="false">Pausar</button></figcaption>
+        <ol>
+          <li class="cmd" style="--i:0">$ git push origin main</li>
+          <li style="--i:1">instalando dependências</li>
+          <li style="--i:2">rodando os testes</li>
+          <li style="--i:3">aplicando migrações no Postgres</li>
+          <li style="--i:4">gerando o build</li>
+          <li style="--i:5">publicando</li>
+          <li class="done" style="--i:6">no ar em conguitos.com.br</li>
+          <li class="cmd gap" style="--i:7">$ cat yolari.txt</li>
+          <li style="--i:8">agentes de IA para WhatsApp</li>
+          <li style="--i:9">atende, agenda e organiza pedidos</li>
+        </ol>
+      </figure>
+    </section>
+
+    <!-- PROJETOS: o índice -->
+    <section id="projetos" class="section container" aria-labelledby="proj-h">
+      <h2 id="proj-h">O que eu já fiz?</h2>
+      <div class="sheet index">
+        <table>
+          <thead>
+            <tr><th scope="col">Projeto</th><th scope="col">O que é</th><th scope="col">Feito com</th><th scope="col">Ano</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="name"><span class="brand"><img src="img/yolari.png" width="32" height="32" alt=""><a href="https://yolari.com.br">Yolari</a></span></td><td class="what">Agentes de IA para WhatsApp, no-code</td><td class="stack">Next.js, Prisma</td><td class="num">2026</td></tr>
+            <tr><td class="name"><a href="#agente">Custom Agent</a></td><td class="what">Agente pessoal de voz, com memória</td><td class="stack">Python, LiveKit</td><td class="num">2026</td></tr>
+            <tr><td class="name">Agent Supply</td><td class="what">Otimiza prompts de agentes de WhatsApp</td><td class="stack">Python, FastAPI</td><td class="num">2026</td></tr>
+            <tr><td class="name">Soluções para Empresas</td><td class="what">Site e agente de IA (trabalhei lá)</td><td class="stack">n8n, Pipedrive</td><td class="num">2026</td></tr>
+            <tr><td class="name"><a href="https://github.com/FrierenSZ/MCPS">MCPS</a></td><td class="what">Servidores MCP, Spotify e n8n</td><td class="stack">MCP, Node.js</td><td class="num">2026</td></tr>
+            <tr><td class="name">Troco de Banana</td><td class="what">Afiliados, APIs de marketplaces (pausado)</td><td class="stack">Supabase, APIs</td><td class="num">2025</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CASE: um projeto aberto -->
+    <section id="agente" class="section container" aria-labelledby="case-h">
+      <div class="case cols">
+        <div class="case__text">
+          <h2 id="case-h">Como funciona o Custom Agent?</h2>
+          <p class="lead">Um agente de voz que age no computador e lembra de tudo.</p>
+          <dl class="facts">
+            <div><dt>O que faz</dt><dd>Conversa por voz e guarda memória.</dd></div>
+          </dl>
+        </div>
+        <figure class="case__visual shot" data-slot="agente" data-kind="product" data-alt="Captura da interface do Custom Agent durante uma conversa">
+          <div class="shot__ui" aria-label="Arquitetura simplificada do Custom Agent" role="img">
+            <div class="shot__top"><span class="shot__title">Arquitetura</span></div>
+            <table>
+              <tbody>
+                <tr><td>Entrada</td><td>Celular ou app desktop</td></tr>
+                <tr><td>Interface</td><td>Next.js</td></tr>
+                <tr><td>Tempo real</td><td>LiveKit, com WebRTC</td></tr>
+                <tr><td>Agente</td><td>Python, com ferramentas MCP</td></tr>
+                <tr><td>Voz</td><td>Deepgram e Cartesia</td></tr>
+                <tr><td>Memória</td><td>Postgres</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STACK: ferramentas na faixa escura -->
+    <section class="band--ink" aria-labelledby="stack-h">
+      <div class="container">
+        <div class="cols">
+          <h2 id="stack-h">Com que ferramentas?</h2>
+          <dl class="legend">
+            <div><dt>linguagens</dt><dd><ul class="tools"><li><img src="img/stack/javascript.svg" width="20" height="20" alt="">JavaScript</li><li><img src="img/stack/typescript.svg" width="20" height="20" alt="">TypeScript</li><li><img src="img/stack/python.svg" width="20" height="20" alt="">Python</li></ul></dd></div>
+            <div><dt>front</dt><dd><ul class="tools"><li><img src="img/stack/react.svg" width="20" height="20" alt="">React</li><li><img src="img/stack/nextdotjs.svg" width="20" height="20" alt="">Next.js</li><li><img src="img/stack/tailwindcss.svg" width="20" height="20" alt="">Tailwind</li></ul></dd></div>
+            <div><dt>back</dt><dd><ul class="tools"><li><img src="img/stack/nodedotjs.svg" width="20" height="20" alt="">Node</li><li><img src="img/stack/fastapi.svg" width="20" height="20" alt="">FastAPI</li></ul></dd></div>
+            <div><dt>dados</dt><dd><ul class="tools"><li><img src="img/stack/postgresql.svg" width="20" height="20" alt="">Postgres</li><li><img src="img/stack/mysql.svg" width="20" height="20" alt="">MySQL</li><li><img src="img/stack/redis.svg" width="20" height="20" alt="">Redis</li><li><img src="img/stack/prisma.svg" width="20" height="20" alt="">Prisma</li><li><img src="img/stack/supabase.svg" width="20" height="20" alt="">Supabase</li><li><img src="img/stack/firebase.svg" width="20" height="20" alt="">Firebase</li></ul></dd></div>
+            <div><dt>ia</dt><dd><ul class="tools"><li><img src="img/stack/googlegemini.svg" width="20" height="20" alt="">Gemini</li><li><img src="img/stack/claude.svg" width="20" height="20" alt="">Claude</li><li>GPT</li></ul></dd></div>
+            <div><dt>agentes</dt><dd><ul class="tools"><li><img src="img/stack/modelcontextprotocol.svg" width="20" height="20" alt="">MCP</li><li><img src="img/stack/livekit.svg" width="20" height="20" alt="">LiveKit</li></ul></dd></div>
+            <div><dt>automação</dt><dd><ul class="tools"><li><img src="img/stack/n8n.svg" width="20" height="20" alt="">n8n</li><li><img src="img/stack/meta.svg" width="20" height="20" alt="">Meta</li></ul></dd></div>
+            <div><dt>crm</dt><dd><ul class="tools"><li>Monday</li><li>Pipedrive</li></ul></dd></div>
+            <div><dt>cloud</dt><dd><ul class="tools"><li><img src="img/stack/googlecloud.svg" width="20" height="20" alt="">Google Cloud</li><li>VPS</li><li><img src="img/stack/docker.svg" width="20" height="20" alt="">Docker</li><li><img src="img/stack/vercel.svg" width="20" height="20" alt="">Vercel</li></ul></dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section container" aria-labelledby="sobre-h">
+      <div class="about cols">
+        <h2 id="sobre-h">Quem escreve esse código?</h2>
+        <div class="about__text">
+          <p class="lead">Fundador da Yolari, plataforma de agentes de IA para WhatsApp. Construo produtos web, agentes e automações, do banco à tela.</p>
+          <dl class="facts">
+            <div><dt>Base</dt><dd>São Paulo, SP, 18 anos.</dd></div>
+            <div><dt>Formato</dt><dd>Remoto, freela por projeto fechado.</dd></div>
+            <div><dt>Empresa</dt><dd><a href="https://yolari.com.br">yolari.com.br</a>, fundada em 2026.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMAÇÃO -->
+    <section id="formacao" class="section container" aria-labelledby="form-h">
+      <div class="rows-wrap cols">
+        <h2 id="form-h">O que estudei?</h2>
+        <ul class="rows">
+          <li><h3>Análise e Desenvolvimento de Sistemas</h3><p>UniFECAF, desde 2026.</p></li>
+          <li><h3>Web Designer</h3><p>Vocação, 2024.</p></li>
+          <li><h3>Python</h3><p>Vocação, 2024.</p></li>
+          <li><h3>Preparação para o Trabalho</h3><p>Vocação, 2024.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FAQ: antes de contratar -->
+    <section class="well" aria-labelledby="faq-h">
+      <div class="container">
+        <div class="cols">
+          <h2 id="faq-h">Dúvidas antes de contratar?</h2>
+          <div class="faq">
+            <details><summary><h3>Trabalha remoto?</h3></summary><p>Sim. Trabalho remoto, de São Paulo.</p></details>
+            <details><summary><h3>Que projetos você pega?</h3></summary><p>Produtos web e agentes de IA, que é o que eu construo.</p></details>
+            <details><summary><h3>Como cobra?</h3></summary><p>Por projeto fechado: escopo e preço combinados antes de começar.</p></details>
+            <details><summary><h3>E depois da entrega?</h3></summary><p>Fica ao seu critério: entrego e encerro, ou sigo com suporte contínuo. Combinamos antes de começar.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO: o fechamento -->
+    <section id="contato" class="section--l container" aria-labelledby="contato-h">
+      <div class="contact rows-wrap cols">
+        <h2 id="contato-h">Como falar comigo?</h2>
+        <div class="contact__body">
+          <a class="contact__mail" href="mailto:ghipolitomonteiro@gmail.com">ghipolitomonteiro@gmail.com</a>
+          <a class="contact__phone" href="https://wa.me/5511958047400?text=Ol%C3%A1%2C%20Guilherme%21%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20saber%20mais%20sobre%20seus%20servi%C3%A7os.%20Podemos%20conversar%20sobre%20um%20projeto%3F" aria-label="Conversar no WhatsApp: +55 11 95804-7400"><img src="img/stack/whatsapp.svg" width="24" height="24" alt="">+55 11 95804-7400</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <a class="mast" href="#main" aria-label="Guilherme Hipólito, voltar ao topo">Guilherme Hipólito</a>
+    <div class="footer__row">
+      <ul>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+        <li><a href="https://yolari.com.br">Yolari</a></li>
+        <li><a href="https://github.com/FrierenSZ">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/guilhermehipolitomonteiro">LinkedIn</a></li>
+      </ul>
+      <p>conguitos.com.br, 2026</p>
+    </div>
+  </footer>
+
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+  <script>
+  document.querySelectorAll('[data-loop]').forEach((el) => {
+    const btn = el.querySelector('[data-loop-toggle]'), last = el.querySelector('ol').lastElementChild;
+    const s = { seen: false, hover: false, focus: false, ready: false, held: matchMedia('(prefers-reduced-motion: reduce)').matches };
+    const run = () => s.seen && !s.hover && !s.focus && !s.held;
+    const sync = () => {
+      el.classList.toggle('is-running', run());
+      btn.textContent = s.held ? 'Reproduzir' : 'Pausar'; btn.setAttribute('aria-pressed', String(s.held));
+      if (s.ready && run()) { s.ready = false; el.classList.add('restart'); void el.offsetWidth; el.classList.remove('restart'); }
+    };
+    last.addEventListener('animationend', () => setTimeout(() => { s.ready = true; sync(); }, 3500));
+    btn.addEventListener('click', () => { s.held = !s.held; sync(); });
+    [['pointerenter', 'hover', true], ['pointerleave', 'hover', false], ['focusin', 'focus', true], ['focusout', 'focus', false]].forEach(([t, k, v]) => el.addEventListener(t, () => { s[k] = v; sync(); }));
+    new IntersectionObserver(([e]) => { s.seen = e.isIntersecting; sync(); }).observe(el);
+  });
+  </script>
+</body>
+</html>
