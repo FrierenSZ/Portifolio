@@ -62,8 +62,7 @@ a:hover { text-decoration-thickness: 2px; }
 .deploy .btn:hover { background: var(--color-ink-2); }
 .deploy .btn:focus-visible { outline-color: var(--color-accent); }
 .js [data-loop]:not(.is-running), .js [data-loop]:not(.is-running) *, .js [data-loop]:not(.is-running) *::before, .js [data-loop]:not(.is-running) *::after { animation-play-state: paused !important; }
-html:not(.js) [data-loop-toggle] { display: none; }
-@media (prefers-reduced-motion: reduce) { .deploy:not(.play) li, .deploy:not(.play) .cmd { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .deploy li, .deploy .cmd { animation: none; } }
 #projetos > h2 { margin-bottom: var(--space-2xl); }
 
 .index { padding: var(--space-xs) var(--space-xl) var(--space-md); }

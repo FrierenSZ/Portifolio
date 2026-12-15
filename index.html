@@ -38,7 +38,7 @@
         </div>
       </div>
       <figure class="deploy" data-loop>
-        <figcaption><span>deploy.sh</span><button class="btn btn--quiet" type="button" data-loop-toggle aria-pressed="false">Pausar</button></figcaption>
+        <figcaption><span>deploy.sh</span></figcaption>
         <ol>
           <li class="cmd" style="--i:0">$ git push origin main</li>
           <li style="--i:1">instalando dependências</li>
@@ -79,9 +79,11 @@
       <div class="case cols">
         <div class="case__text">
           <h2 id="case-h">Como funciona o Custom Agent?</h2>
-          <p class="lead">Um agente de voz que age no computador e lembra de tudo.</p>
+          <p class="lead">Agente pessoal, controlado por voz.</p>
           <dl class="facts">
-            <div><dt>O que faz</dt><dd>Conversa por voz e guarda memória.</dd></div>
+            <div><dt>Conversa</dt><dd>Responde por voz.</dd></div>
+            <div><dt>Age</dt><dd>Executa tarefas no computador via MCP.</dd></div>
+            <div><dt>Lembra</dt><dd>Guarda tudo no Postgres.</dd></div>
           </dl>
         </div>
         <figure class="case__visual shot" data-slot="agente" data-kind="product" data-alt="Captura da interface do Custom Agent durante uma conversa">
@@ -89,10 +91,10 @@
             <div class="shot__top"><span class="shot__title">Arquitetura</span></div>
             <table>
               <tbody>
-                <tr><td>Entrada</td><td>Celular ou app desktop</td></tr>
+                <tr><td>Entrada</td><td>Celular ou desktop</td></tr>
                 <tr><td>Interface</td><td>Next.js</td></tr>
                 <tr><td>Tempo real</td><td>LiveKit, com WebRTC</td></tr>
-                <tr><td>Agente</td><td>Python, com ferramentas MCP</td></tr>
+                <tr><td>Agente</td><td>Python e MCP</td></tr>
                 <tr><td>Voz</td><td>Deepgram e Cartesia</td></tr>
                 <tr><td>Memória</td><td>Postgres</td></tr>
               </tbody>
@@ -196,17 +198,14 @@
 document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
   <script>
   document.querySelectorAll('[data-loop]').forEach((el) => {
-    const btn = el.querySelector('[data-loop-toggle]'), last = el.querySelector('ol').lastElementChild;
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const s = { seen: false, ready: false, held: reduced };
+    const last = el.querySelector('ol').lastElementChild;
+    const s = { seen: false, ready: false, held: matchMedia('(prefers-reduced-motion: reduce)').matches };
     const run = () => s.seen && !s.held;
     const sync = () => {
       el.classList.toggle('is-running', run());
-      btn.textContent = s.held ? 'Reproduzir' : 'Pausar'; btn.setAttribute('aria-pressed', String(s.held));
       if (s.ready && run()) { s.ready = false; el.classList.add('restart'); void el.offsetWidth; el.classList.remove('restart'); }
     };
     last.addEventListener('animationend', () => setTimeout(() => { s.ready = true; sync(); }, 3500));
-    btn.addEventListener('click', () => { if (reduced && !el.classList.contains('play')) { el.classList.add('play'); s.ready = true; } s.held = !s.held; sync(); });
     new IntersectionObserver(([e]) => { s.seen = e.isIntersecting; sync(); }).observe(el);
   });
   </script>
