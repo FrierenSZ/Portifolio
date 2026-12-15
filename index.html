@@ -197,16 +197,16 @@ document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && 
   <script>
   document.querySelectorAll('[data-loop]').forEach((el) => {
     const btn = el.querySelector('[data-loop-toggle]'), last = el.querySelector('ol').lastElementChild;
-    const s = { seen: false, hover: false, focus: false, ready: false, held: matchMedia('(prefers-reduced-motion: reduce)').matches };
-    const run = () => s.seen && !s.hover && !s.focus && !s.held;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const s = { seen: false, ready: false, held: reduced };
+    const run = () => s.seen && !s.held;
     const sync = () => {
       el.classList.toggle('is-running', run());
       btn.textContent = s.held ? 'Reproduzir' : 'Pausar'; btn.setAttribute('aria-pressed', String(s.held));
       if (s.ready && run()) { s.ready = false; el.classList.add('restart'); void el.offsetWidth; el.classList.remove('restart'); }
     };
     last.addEventListener('animationend', () => setTimeout(() => { s.ready = true; sync(); }, 3500));
-    btn.addEventListener('click', () => { s.held = !s.held; sync(); });
-    [['pointerenter', 'hover', true], ['pointerleave', 'hover', false], ['focusin', 'focus', true], ['focusout', 'focus', false]].forEach(([t, k, v]) => el.addEventListener(t, () => { s[k] = v; sync(); }));
+    btn.addEventListener('click', () => { if (reduced && !el.classList.contains('play')) { el.classList.add('play'); s.ready = true; } s.held = !s.held; sync(); });
     new IntersectionObserver(([e]) => { s.seen = e.isIntersecting; sync(); }).observe(el);
   });
   </script>

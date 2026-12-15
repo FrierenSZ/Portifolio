@@ -57,12 +57,13 @@ a:hover { text-decoration-thickness: 2px; }
 .deploy .done { margin-top: var(--space-md); padding: 0 var(--space-md); background: var(--color-accent); color: var(--color-accent-ink); font-weight: 500; }
 @keyframes line { from { opacity: 0; transform: translateY(8px); } }
 @keyframes type { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
-.deploy.restart li { animation: none; }
+.deploy.restart li, .deploy.restart .cmd { animation: none; }
 .deploy .btn { min-height: 44px; border-color: var(--color-muted); color: var(--color-paper); font-family: var(--font-display); }
 .deploy .btn:hover { background: var(--color-ink-2); }
+.deploy .btn:focus-visible { outline-color: var(--color-accent); }
 .js [data-loop]:not(.is-running), .js [data-loop]:not(.is-running) *, .js [data-loop]:not(.is-running) *::before, .js [data-loop]:not(.is-running) *::after { animation-play-state: paused !important; }
 html:not(.js) [data-loop-toggle] { display: none; }
-@media (prefers-reduced-motion: reduce) { .deploy li, .deploy .cmd { animation: none; } [data-loop-toggle] { display: none; } }
+@media (prefers-reduced-motion: reduce) { .deploy:not(.play) li, .deploy:not(.play) .cmd { animation: none; } }
 #projetos > h2 { margin-bottom: var(--space-2xl); }
 
 .index { padding: var(--space-xs) var(--space-xl) var(--space-md); }
