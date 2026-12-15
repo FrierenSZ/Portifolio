@@ -76,26 +76,25 @@
 
     <!-- CASE: um projeto aberto -->
     <section id="agente" class="section container" aria-labelledby="case-h">
-      <div class="case cols">
-        <div class="case__text">
-          <h2 id="case-h">Como funciona o Custom Agent?</h2>
-          <p class="lead">Agente pessoal, controlado por voz.</p>
-          <dl class="facts">
-            <div><dt>Conversa</dt><dd>Responde por voz.</dd></div>
-            <div><dt>Age</dt><dd>Executa tarefas no computador via MCP.</dd></div>
-            <div><dt>Lembra</dt><dd>Guarda tudo no Postgres.</dd></div>
-          </dl>
-        </div>
-        <figure class="case__visual shot" data-slot="agente" data-kind="product" data-alt="Captura da interface do Custom Agent durante uma conversa">
+      <div class="rows-wrap cols">
+        <h2 id="case-h">Como funciona o Custom Agent?</h2>
+        <ul class="rows rows--tall">
+          <li><h3>O que é</h3><p>Um agente de IA pessoal, na mesma linha do Hermes Agent: você fala, ele entende e executa. Abre apps, mexe em arquivos do computador e guarda memória das conversas, então não começa do zero a cada vez.</p></li>
+          <li><h3>Como usar</h3><p>Ativa por palavra-chave ou push-to-talk, pelo celular ou pelo computador. Também roda num ESP32, em hardware próprio.</p></li>
+          <li><h3>Por baixo</h3><p>A interface é em Next.js. O áudio vai em tempo real por LiveKit e WebRTC, o agente roda em Python com ferramentas MCP, Deepgram e Cartesia cuidam da voz e o Postgres guarda a memória.</p></li>
+          <li><h3>Limites</h3><p>Por depender de APIs de terceiros, a resposta tem um pouco de delay. A ideia é a mesma dos agentes pessoais mais conhecidos.</p></li>
+        </ul>
+      </div>
+      <div class="cols arch">
+        <figure class="shot shot--flow" data-slot="agente" data-kind="product" data-alt="Captura da interface do Custom Agent durante uma conversa">
           <div class="shot__ui" aria-label="Arquitetura simplificada do Custom Agent" role="img">
             <div class="shot__top"><span class="shot__title">Arquitetura</span></div>
             <table>
               <tbody>
-                <tr><td>Entrada</td><td>Celular ou desktop</td></tr>
                 <tr><td>Interface</td><td>Next.js</td></tr>
-                <tr><td>Tempo real</td><td>LiveKit, com WebRTC</td></tr>
-                <tr><td>Agente</td><td>Python e MCP</td></tr>
-                <tr><td>Voz</td><td>Deepgram e Cartesia</td></tr>
+                <tr><td>Tempo real</td><td>LiveKit, WebRTC</td></tr>
+                <tr><td>Agente</td><td>Python, MCP</td></tr>
+                <tr><td>Voz</td><td>Deepgram, Cartesia</td></tr>
                 <tr><td>Memória</td><td>Postgres</td></tr>
               </tbody>
             </table>
