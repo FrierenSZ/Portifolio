@@ -182,4 +182,14 @@ html:not(.js) [data-loop-toggle] { display: none; }
   .legend > div { grid-template-columns: minmax(0, 1fr); gap: var(--space-2xs); }
   .shot__ui { padding: var(--space-md); }
   .nav__links .nav__mail { display: none; }
+  :root { --section-gap-s: 40px; --section-gap: 56px; --section-gap-l: 64px; }
+  .nav { padding-block: var(--space-sm); min-height: 0; }
+  .hero { padding-block: var(--space-lg); }
+  .hero__actions .btn { flex: 1 1 100%; justify-content: center; }
+  .deploy ol { line-height: 1.8; margin-top: var(--space-md); }
+  .shot { min-height: 0; }
+  .shot__ui { position: static; }
+  .shot td { height: 44px; }
+  .hero__head, .head-split, .case, .about, .rows-wrap, .well .cols { row-gap: var(--space-md); }
+  .contact__phone { font-size: var(--text-lg); }
 }
